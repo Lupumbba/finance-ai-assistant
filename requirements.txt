@@ -1,0 +1,51 @@
+# Finance AI Assistant Dependencies
+# Core
+click>=8.1.0
+rich>=13.0.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# Data Sources
+finnhub-python>=2.4.0
+yfinance>=0.2.31
+alpha_vantage>=2.3.1
+feedparser>=6.0.0
+requests>=2.31.0
+
+# Data Processing
+pandas>=2.2.0
+numpy>=1.26.0
+
+# AI Models
+openai>=1.12.0
+anthropic>=0.18.0
+volcengine-python-sdk>=1.0.0
+httpx>=0.27.0
+
+# NLP / Sentiment
+transformers>=4.38.0
+torch>=2.2.0
+scikit-learn>=1.4.0
+
+# Backend API
+fastapi>=0.110.0
+uvicorn>=0.27.0
+pydantic>=2.6.0
+
+# Web Interface
+streamlit>=1.31.0
+plotly>=5.19.0
+streamlit-aggrid>=1.0.0
+
+# CLI Enhancement
+prompt-toolkit>=3.0.0
+
+# Scheduling
+apscheduler>=3.10.0
+
+# Cache
+sqlite3  # built-in
+
+# Dev
+pytest>=8.0.0
+pytest-asyncio>=0.23.0

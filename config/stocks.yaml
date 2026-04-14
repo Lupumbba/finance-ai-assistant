@@ -1,0 +1,107 @@
+# Finance AI Assistant - 关注股票池配置
+# 按板块分类管理
+
+sectors:
+  tech:
+    name: "科技巨头"
+    emoji: "🔵"
+    stocks:
+      - symbol: AAPL
+        name: "Apple"
+      - symbol: MSFT
+        name: "Microsoft"
+      - symbol: NVDA
+        name: "NVIDIA"
+      - symbol: GOOGL
+        name: "Alphabet"
+      - symbol: AMZN
+        name: "Amazon"
+      - symbol: META
+        name: "Meta Platforms"
+      - symbol: TSLA
+        name: "Tesla"
+      - symbol: AVGO
+        name: "Broadcom"
+      - symbol: CRM
+        name: "Salesforce"
+      - symbol: AMD
+        name: "AMD"
+      - symbol: NFLX
+        name: "Netflix"
+      - symbol: ORCL
+        name: "Oracle"
+
+  finance:
+    name: "金融蓝筹"
+    emoji: "🟢"
+    stocks:
+      - symbol: JPM
+        name: "JPMorgan Chase"
+      - symbol: GS
+        name: "Goldman Sachs"
+      - symbol: BAC
+        name: "Bank of America"
+      - symbol: V
+        name: "Visa"
+      - symbol: MA
+        name: "Mastercard"
+      - symbol: MS
+        name: "Morgan Stanley"
+      - symbol: BLK
+        name: "BlackRock"
+      - symbol: AXP
+        name: "American Express"
+
+  consumer:
+    name: "消费品牌"
+    emoji: "🟡"
+    stocks:
+      - symbol: KO
+        name: "Coca-Cola"
+      - symbol: PEP
+        name: "PepsiCo"
+      - symbol: COST
+        name: "Costco"
+      - symbol: WMT
+        name: "Walmart"
+      - symbol: MCD
+        name: "McDonald's"
+
+  healthcare:
+    name: "医疗健康"
+    emoji: "🔴"
+    stocks:
+      - symbol: UNH
+        name: "UnitedHealth"
+      - symbol: JNJ
+        name: "Johnson & Johnson"
+      - symbol: PFE
+        name: "Pfizer"
+      - symbol: LLY
+        name: "Eli Lilly"
+      - symbol: ABBV
+        name: "AbbVie"
+
+  energy:
+    name: "能源工业"
+    emoji: "🟣"
+    stocks:
+      - symbol: XOM
+        name: "Exxon Mobil"
+      - symbol: CVX
+        name: "Chevron"
+      - symbol: CAT
+        name: "Caterpillar"
+      - symbol: BA
+        name: "Boeing"
+
+  other:
+    name: "其他明星"
+    emoji: "⭐"
+    stocks:
+      - symbol: DIS
+        name: "Walt Disney"
+      - symbol: UBER
+        name: "Uber"
+      - symbol: SQ
+        name: "Block"

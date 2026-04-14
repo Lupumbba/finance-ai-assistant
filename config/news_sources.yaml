@@ -1,0 +1,86 @@
+# Finance AI Assistant - 新闻源配置
+# RSS Feeds 和 API 数据源
+
+sources:
+  # API 数据源
+  finnhub:
+    type: api
+    name: "Finnhub"
+    base_url: "https://finnhub.io/api/v1"
+    enabled: true
+    rate_limit: 60  # 每分钟请求数
+
+  alpha_vantage:
+    type: api
+    name: "Alpha Vantage"
+    base_url: "https://www.alphavantage.co/query"
+    enabled: true
+    rate_limit: 25  # 每天 25 次
+
+  yfinance:
+    type: api
+    name: "Yahoo Finance"
+    enabled: true
+    rate_limit: 0  # 无限制
+
+  # RSS 新闻源
+  rss_feeds:
+    - name: "CNBC"
+      url: "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+      category: "general"
+      language: "en"
+      enabled: true
+
+    - name: "Reuters Business"
+      url: "https://feeds.reuters.com/reuters/businessNews"
+      category: "business"
+      language: "en"
+      enabled: true
+
+    - name: "Reuters Markets"
+      url: "https://feeds.reuters.com/reuters/marketsNews"
+      category: "markets"
+      language: "en"
+      enabled: true
+
+    - name: "MarketWatch"
+      url: "https://feeds.marketwatch.com/marketwatch/topstories/"
+      category: "markets"
+      language: "en"
+      enabled: true
+
+    - name: "Seeking Alpha"
+      url: "https://seekingalpha.com/market_currents.xml"
+      category: "analysis"
+      language: "en"
+      enabled: true
+
+    - name: "WSJ"
+      url: "https://feeds.a WSJ.com/rss/RSSMarketsMain.xml"
+      category: "markets"
+      language: "en"
+      enabled: true
+
+    - name: "Financial Times"
+      url: "https://www.ft.com/rss/home"
+      category: "global"
+      language: "en"
+      enabled: true
+
+    - name: "Bloomberg"
+      url: "https://feeds.bloomberg.com/markets/news.rss"
+      category: "markets"
+      language: "en"
+      enabled: true
+
+    - name: "CNBC Tech"
+      url: "https://www.cnbc.com/id/19854910/device/rss/rss.html"
+      category: "tech"
+      language: "en"
+      enabled: true
+
+    - name: "CNBC Finance"
+      url: "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+      category: "finance"
+      language: "en"
+      enabled: true
