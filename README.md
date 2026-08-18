@@ -36,7 +36,7 @@ AI 引擎层:  OpenAI / Claude / DeepSeek / 豆包 / Ollama (可插拔)
 
 ```bash
 # 克隆仓库
-git clone https://github.com/YOUR_USERNAME/finance-ai-assistant.git
+git clone https://github.com/Lupumbba/finance-ai-assistant.git
 cd finance-ai-assistant
 
 # 创建虚拟环境
